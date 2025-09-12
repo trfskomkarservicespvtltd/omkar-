@@ -1,3 +1,41 @@
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-banner {
+    height: 60vh; /* Reduce banner height for tablets/phones */
+    padding: 0 15px;
+  }
+
+  .hero-content h1 {
+    font-size: 1.8rem; /* Smaller headline */
+    line-height: 1.3;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+
+  .hero-buttons .btn {
+    display: block; /* Stack buttons vertically */
+    width: 100%;
+    margin: 8px 0;
+    font-size: 1rem;
+    padding: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-banner {
+    height: 50vh; /* Even smaller height for small phones */
+  }
+
+  .hero-content h1 {
+    font-size: 1.5rem;
+  }
+
+  .hero-content p {
+    font-size: 0.9rem;
+  }
+}
 /* Hero Banner */
 .hero-banner {
   position: relative;
