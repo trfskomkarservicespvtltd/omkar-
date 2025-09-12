@@ -1,11 +1,330 @@
-<!-- Hero Banner Section -->
-<section class="hero-banner">
-  <div class="hero-content">
-    <h1>Trusted Financial Growth, Backed by Compliance</h1>
-    <p>Omkar Enterprises – Incorporated under the Companies Act, 2013. Delivering transparency, accountability, and long-term value.</p>
-    <div class="hero-buttons">
-      <a href="/about.html" class="btn">Learn More About Us</a>
-      <a href="/investor-relations.html" class="btn btn-outline">Investor Login</a>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Omkar Enterprises – Compliant & Transparent Financial Solutions</title>
+  <meta name="description" content="Omkar Enterprises, incorporated under the Companies Act, 2013, is a corporate financial services company in India focused on compliance, transparency, and sustainable value creation for stakeholders." />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="Omkar Enterprises – Compliant & Transparent Financial Solutions" />
+  <meta property="og:description" content="Omkar Enterprises is a corporate financial services company in India focused on compliance, transparency, and sustainable value creation for stakeholders." />
+  <meta property="og:image" content="/assets/images/home-banner.webp" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://your-username.github.io/your-repo-name/" />
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Omkar Enterprises – Compliant & Transparent Financial Solutions" />
+  <meta name="twitter:description" content="Omkar Enterprises is a corporate financial services company in India focused on compliance, transparency, and sustainable value creation for stakeholders." />
+  <meta name="twitter:image" content="/assets/images/home-banner.webp" />
+
+  <!-- Structured data (Organization) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Omkar Enterprises",
+    "url": "https://your-username.github.io/your-repo-name/",
+    "logo": "https://your-username.github.io/your-repo-name/assets/images/logo.png",
+    "sameAs": [],
+    "foundingDate": "2023",
+    "legalName": "Omkar Enterprises Private Limited",
+    "description": "Omkar Enterprises is a corporate financial services company in India focused on compliance, transparency, and sustainable stakeholder value."
+  }
+  </script>
+
+  <!-- Basic styles (inline for GitHub Pages convenience) -->
+  <style>
+    /* Reset-ish */
+    :root{
+      --brand:#0b63d6;
+      --accent:#178a4c;
+      --dark:#0b0b0b;
+      --muted:#6b7280;
+      --bg:#ffffff;
+      --card:#f8fafc;
+      --max-width:1100px;
+      --radius:8px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      color:var(--dark);
+      background:var(--bg);
+      line-height:1.6;
+      -webkit-font-smoothing:antialiased;
+    }
+    a{color:var(--brand);text-decoration:none}
+    .container{max-width:var(--max-width);margin:0 auto;padding:24px}
+
+    /* Header / nav */
+    header{position:sticky;top:0;background:rgba(255,255,255,0.95);backdrop-filter:saturate(120%) blur(6px);border-bottom:1px solid #eef2f7;z-index:40}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 24px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{width:44px;height:44px;object-fit:contain}
+    .brand h2{font-size:1rem;margin:0;font-weight:700}
+    nav ul{display:flex;gap:14px;list-style:none}
+    nav a{padding:8px 10px;border-radius:6px;font-size:0.95rem;color:var(--dark)}
+    nav a:hover{background:#f1f5f9}
+
+    /* Mobile menu */
+    .menu-toggle{display:none;background:transparent;border:0;font-size:1.2rem;padding:8px}
+    @media (max-width:820px){
+      nav ul{display:none;position:absolute;top:64px;right:24px;flex-direction:column;background:#fff;border:1px solid #eef2f7;padding:10px;border-radius:8px;box-shadow:0 8px 24px rgba(15,23,42,0.08)}
+      .menu-toggle{display:inline-block}
+      .nav{padding:10px 16px}
+    }
+
+    /* Hero */
+    .hero-banner{
+      position:relative;
+      width:100%;
+      height:78vh;
+      min-height:420px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:#fff;
+      text-align:center;
+      background-image:linear-gradient(rgba(3,7,18,0.45), rgba(3,7,18,0.45)), url('/assets/images/home-banner.webp');
+      background-position:center;
+      background-size:cover;
+      background-repeat:no-repeat;
+      padding:0 20px;
+    }
+    .hero-content{position:relative;z-index:2;max-width:980px}
+    .hero-content h1{font-size:2.4rem;margin-bottom:12px;letter-spacing:-0.02em}
+    .hero-content p{font-size:1.05rem;color:rgba(255,255,255,0.92);margin-bottom:18px}
+    .hero-buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+    .btn{
+      display:inline-block;padding:12px 20px;border-radius:8px;background:var(--brand);color:#fff;font-weight:600;text-decoration:none;box-shadow:0 6px 18px rgba(11,99,214,0.12);
+      transition:all .18s ease;
+    }
+    .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(11,99,214,0.14)}
+    .btn-outline{background:transparent;color:#fff;border:2px solid rgba(255,255,255,0.9)}
+
+    /* Feature strip */
+    .highlights{background:#fbfdff;padding:24px 0;border-top:1px solid #eef2f7;border-bottom:1px solid #eef2f7}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:var(--max-width);margin:0 auto;padding:8px 24px}
+    .feature{background:transparent;padding:12px;border-radius:8px;text-align:center}
+    .feature h4{margin-top:8px;font-size:0.95rem}
+    .feature p{font-size:0.9rem;color:var(--muted);margin-top:6px}
+    @media (max-width:960px){.grid{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:520px){.grid{grid-template-columns:1fr}}
+
+    /* Content sections */
+    section.content{padding:48px 0}
+    .content .card{background:var(--card);padding:22px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.04)}
+    .content h2{font-size:1.4rem;margin-bottom:12px}
+    .content p.lead{color:var(--muted);margin-bottom:16px;font-size:1rem}
+
+    /* Services grid */
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service-card{background:#fff;padding:18px;border-radius:10px;border:1px solid #eef2f7}
+    .service-card h3{font-size:1.05rem;margin-bottom:8px}
+    .service-card p{color:var(--muted);font-size:0.95rem}
+    @media (max-width:960px){.services-grid{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:640px){.services-grid{grid-template-columns:1fr}}
+
+    /* CTA strip */
+    .cta-strip{background:linear-gradient(90deg,var(--brand), #0060c6);color:#fff;padding:26px;border-radius:10px;margin:18px 0;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .cta-strip p{margin:0;font-weight:600}
+    .cta-strip a{background:#fff;color:var(--brand);padding:10px 14px;border-radius:8px;font-weight:700}
+
+    /* Footer */
+    footer{background:#071233;color:#fff;padding:30px 16px;margin-top:28px}
+    footer .f-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:var(--max-width);margin:0 auto}
+    footer a{color:#cfe4ff}
+    .disclaimer{font-size:0.86rem;color:#c9d9ff;margin-top:12px}
+    @media (max-width:720px){footer .f-grid{grid-template-columns:1fr}}
+
+    /* small helpers */
+    .muted{color:var(--muted)}
+    .small{font-size:0.9rem}
+  </style>
+</head>
+<body>
+  <!-- Header / Nav -->
+  <header role="banner" aria-label="Main header">
+    <div class="nav container">
+      <div class="brand">
+        <!-- Replace src with your logo path -->
+        <img src="/assets/images/logo.png" alt="Omkar Enterprises logo" onerror="this.style.display='none'">
+        <h2>Omkar Enterprises</h2>
+      </div>
+
+      <nav role="navigation" aria-label="Main navigation">
+        <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" onclick="toggleMenu(this)">☰</button>
+        <ul id="main-nav">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/services.html">Services</a></li>
+          <li><a href="/investor-relations.html">Investor Relations</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
     </div>
-  </div>
-</section>
+  </header>
+
+  <!-- Hero Banner Section -->
+  <section class="hero-banner" role="img" aria-label="Corporate banner showing trust and compliance">
+    <div class="hero-content container">
+      <h1>Trusted Financial Growth, Backed by Compliance</h1>
+      <p>Omkar Enterprises – Incorporated under the Companies Act, 2013. Delivering transparency, accountability, and long-term value.</p>
+      <div class="hero-buttons">
+        <a href="/about.html" class="btn" title="Learn more about Omkar Enterprises">Learn More About Us</a>
+        <a href="/investor-relations.html" class="btn btn-outline" title="Investor login for registered investors">Investor Login</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick highlights -->
+  <section class="highlights" aria-hidden="false">
+    <div class="grid" role="list">
+      <div class="feature" role="listitem" aria-label="Compliant with Companies Act">
+        <div aria-hidden="true" style="font-size:24px">✅</div>
+        <h4>Legally Incorporated</h4>
+        <p>Registered under Companies Act, 2013</p>
+      </div>
+      <div class="feature" role="listitem" aria-label="MOA and AOA governance">
+        <div aria-hidden="true" style="font-size:24px">📜</div>
+        <h4>MOA &amp; AOA Governance</h4>
+        <p>Operations guided by our constitutional documents</p>
+      </div>
+      <div class="feature" role="listitem" aria-label="Transparent reporting">
+        <div aria-hidden="true" style="font-size:24px">📊</div>
+        <h4>Transparent Reporting</h4>
+        <p>Regular investor updates for registered stakeholders</p>
+      </div>
+      <div class="feature" role="listitem" aria-label="Professional leadership">
+        <div aria-hidden="true" style="font-size:24px">👥</div>
+        <h4>Professional Leadership</h4>
+        <p>Experienced team focused on governance and value</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About teaser -->
+  <main>
+    <section class="content">
+      <div class="container">
+        <div class="card">
+          <div style="display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap">
+            <div style="flex:1;min-width:260px">
+              <h2>About Omkar Enterprises</h2>
+              <p class="lead">Omkar Enterprises is a professionally managed financial services company incorporated under the Companies Act, 2013. We provide compliant and ethical financial solutions built on transparency, governance, and long-term value creation.</p>
+              <p class="small muted">We operate within the framework of our Memorandum &amp; Articles of Association (MOA &amp; AOA) and Indian corporate regulations. Our Investor Relations are intended strictly for registered stakeholders.</p>
+              <p style="margin-top:12px"><a class="btn" href="/about.html">Read Full Profile</a></p>
+            </div>
+
+            <div style="width:320px;min-width:220px;">
+              <img src="/assets/images/about-card.webp" alt="Omkar Enterprises office and team" style="width:100%;border-radius:8px;display:block;object-fit:cover">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services teaser -->
+    <section class="content" aria-labelledby="services-title" id="services">
+      <div class="container">
+        <h2 id="services-title">Our Services</h2>
+        <p class="lead">We provide corporate financial services with a focus on compliance, risk management and clear reporting to stakeholders. Below are key focus areas.</p>
+
+        <div class="services-grid" style="margin-top:18px">
+          <article class="service-card" aria-labelledby="s1">
+            <h3 id="s1">Financial Management & Strategy</h3>
+            <p>Strategic financial planning and management designed to achieve sustainable growth while preserving compliance and governance standards.</p>
+          </article>
+
+          <article class="service-card" aria-labelledby="s2">
+            <h3 id="s2">Investor Reporting & Compliance</h3>
+            <p>Accurate, timely reporting for registered stakeholders; documentation consistent with MOA, AOA and the Companies Act, 2013.</p>
+          </article>
+
+          <article class="service-card" aria-labelledby="s3">
+            <h3 id="s3">Risk & Governance Support</h3>
+            <p>Governance advisory and risk mitigation frameworks to safeguard stakeholder interests and ensure regulatory adherence.</p>
+          </article>
+        </div>
+
+        <p style="margin-top:14px"><a class="btn" href="/services.html">View All Services</a></p>
+      </div>
+    </section>
+
+    <!-- Investor relations CTA -->
+    <section class="container" style="padding:0 16px 48px">
+      <div class="cta-strip" role="region" aria-label="Investor relations call to action">
+        <div>
+          <p style="margin-bottom:6px">Investor Relations — Secure Access</p>
+          <p class="small">This portal is for existing, registered investors only. For access requests, contact our corporate office.</p>
+        </div>
+        <div style="display:flex;gap:10px;align-items:center">
+          <a href="/investor-relations.html" title="Investor login for registered stakeholders">Investor Login</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer role="contentinfo">
+    <div class="f-grid container">
+      <div>
+        <h3>Omkar Enterprises</h3>
+        <p class="small muted">Omkar Enterprises Private Limited — Incorporated under the Companies Act, 2013.</p>
+        <p class="small muted" style="margin-top:8px">Registered Office: [Your Registered Office Address]</p>
+        <p class="small muted">Email: <a href="mailto:info@omkarenterprises.example">info@omkarenterprises.example</a> | Phone: <a href="tel:+91-XXXXXXXXXX">+91-XXXXXXXXXX</a></p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul style="list-style:none;padding-left:0;margin-top:8px">
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/services.html">Services</a></li>
+          <li><a href="/investor-relations.html">Investor Relations</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container" style="margin-top:16px">
+      <p class="disclaimer">Disclaimer: Omkar Enterprises does not solicit public investments. All investor communications and materials on this website are intended for registered stakeholders only and are provided in compliance with the Companies Act, 2013 and the company's MOA &amp; AOA.</p>
+      <p class="small muted" style="margin-top:10px">&copy; <span id="year"></span> Omkar Enterprises. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Small JS: mobile nav toggle and year -->
+  <script>
+    function toggleMenu(btn){
+      const ul = document.getElementById('main-nav');
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', !expanded);
+      if(ul.style.display === 'flex' || ul.style.display === 'block'){
+        ul.style.display = 'none';
+      } else {
+        ul.style.display = 'block';
+      }
+    }
+    // set copyright year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Close mobile menu on outside click
+    document.addEventListener('click', function(e){
+      const ul = document.getElementById('main-nav');
+      const btn = document.querySelector('.menu-toggle');
+      if(window.innerWidth <= 820){
+        if(!e.target.closest('#main-nav') && !e.target.closest('.menu-toggle')){
+          if(ul) ul.style.display = 'none';
+          if(btn) btn.setAttribute('aria-expanded', false);
+        }
+      }
+    });
+
+    // Prefer smooth scrolling for in-page anchors
+    try { document.documentElement.style.scrollBehavior = 'smooth'; } catch(e){}
+  </script>
+</body>
+</html>
